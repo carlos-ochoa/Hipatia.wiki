@@ -1,0 +1,1 @@
+This section discusses the philosophy behind the structure of the code. Includes followed design patterns, conventions, diagrams, etc. Everything that can be important to onboard people to the project.
